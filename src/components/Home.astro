@@ -54,6 +54,7 @@ const others = data.projects.filter((p) => !p.featured);
       <div class="stack">
         <span class="label">{t.methodEyebrow}</span>
         <h2>{t.methodTitle}</h2>
+        <p class="aside wide">{t.methodLead}</p>
       </div>
       <ol class="steps">
         {t.steps.map((s, i) => (
@@ -102,9 +103,10 @@ const others = data.projects.filter((p) => !p.featured);
   .section { padding-block: var(--space-12) 40px; display: flex; flex-direction: column; gap: 40px; }
   .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-2); }
   .stack { display: flex; flex-direction: column; gap: 10px; }
+  .aside.wide { max-width: 720px; }
   .aside { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 440px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: var(--space-3); align-items: start; }
-  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px 24px; }
   .steps li { border-top: 3px solid var(--brand); padding-top: 20px; display: flex; flex-direction: column; gap: 10px; }
   .steps li.last { border-top-color: var(--accent); }
   .steps .num { color: var(--accent-text); font-size: 13px; }
