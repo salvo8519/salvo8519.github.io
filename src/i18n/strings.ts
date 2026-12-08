@@ -39,15 +39,15 @@ export const strings = {
       { title: "Enterprise authentication service", status: "Designed", text: "Designed together with its security, architecture and GDPR analyses, including a record of processing activities. FastAPI." },
     ],
     methodEyebrow: "How I work",
-    methodTitle: "From the real process to software in production",
+    methodTitle: "Five phases, from the process to software in operation",
     methodLead:
       "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. Development is AI-native: coding agents work from specifications and contracts (spec-driven, contract-first).",
     steps: [
       { title: "Processes and goals", text: "Study the as-is processes and flows with the people who do the work, gather their needs and design the to-be: a plan for digitalization and optimization, with AI where it adds value." },
       { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, and decide contracts, data and security up front, so the system grows without rewrites." },
-      { title: "Integrations and APIs", text: "Integrate AI models from different providers and local on-premise models through gateways and middleware; connect ERP, management software and third-party services through documented APIs built on established patterns, assembling existing components or creating custom ones." },
-      { title: "Prototype and AI-native development", text: "Build a prototype on real data in a few days and validate it with the users; then develop in sprints, AI-native and spec-driven, with coding agents, roadmap and issues, versioned code, automated tests and CI/CD." },
-      { title: "Scalability and operations", text: "Deploy in containers, with separate environments and configuration managed as code; ensure observability, access control, audit and planned releases, on-premise, in the cloud or on Kubernetes." },
+      { title: "Integrations and APIs", text: "Integrate AI models from different providers and local on-premise models through gateways and middleware; connect ERP, business software and external services with documented APIs based on established patterns, assembling existing components or building custom ones." },
+      { title: "Prototype and AI-native development", text: "Build a prototype on real data in a few days and validate it with the users; then develop in sprints with coding agents driven by specifications: roadmap and issues, versioned code, automated tests, evaluation of answer quality and CI/CD." },
+      { title: "Scalability and operations", text: "Deploy in containers on company servers, in the cloud or on Kubernetes, with separate environments and configuration as code; ensure observability, audit, access and cost control, and GDPR compliance; support the users through adoption." },
     ],
     contactTitle: "Bringing AI into a real process?",
     contactText:
@@ -83,15 +83,15 @@ export const strings = {
       { title: "Servizio di autenticazione enterprise", status: "Progettato", text: "Progettato insieme alle analisi di sicurezza, di architettura e GDPR, compreso il registro dei trattamenti. FastAPI." },
     ],
     methodEyebrow: "Come lavoro",
-    methodTitle: "Dal processo reale al software in produzione",
+    methodTitle: "Cinque fasi, dal processo al software in esercizio",
     methodLead:
       "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Lo sviluppo è AI-native: agenti di programmazione che lavorano da specifiche e contratti (spec-driven, contract-first).",
     steps: [
       { title: "Processi e obiettivi", text: "Studiare i processi as-is e i flussi con chi fa il lavoro, raccogliere le esigenze e disegnare il to-be: un piano di digitalizzazione e ottimizzazione, con l'AI dove porta valore." },
       { title: "Requisiti e architettura", text: "Scrivere requisiti e criteri di accettazione prima del codice e decidere in anticipo contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
-      { title: "Integrazioni e API", text: "Integrare modelli AI di fornitori diversi e modelli locali on-premise attraverso gateway e middleware; collegare ERP, gestionali e servizi di terze parti con API documentate e costruite su pattern consolidati, assemblando componenti esistenti o creandone di personalizzati." },
-      { title: "Prototipo e sviluppo AI-native", text: "Costruire in pochi giorni un prototipo su dati reali e validarlo con gli utenti; poi sviluppare a sprint in modo AI-native e spec-driven, con agenti di programmazione, roadmap e issue, codice versionato, test automatici e CI/CD." },
-      { title: "Scalabilità ed esercizio", text: "Distribuire in container, con ambienti separati e configurazione gestita come codice; garantire osservabilità, controllo degli accessi, audit e rilasci pianificati, on-premise, in cloud o su Kubernetes." },
+      { title: "Integrazioni e API", text: "Integrare modelli AI di fornitori diversi e modelli locali on-premise tramite gateway e middleware; collegare ERP, gestionali e servizi esterni con API documentate e basate su pattern consolidati, assemblando componenti esistenti o sviluppandone su misura." },
+      { title: "Prototipo e sviluppo AI-native", text: "Costruire in pochi giorni un prototipo su dati reali e validarlo con gli utenti; poi sviluppare a sprint con agenti di programmazione guidati dalle specifiche: roadmap e issue, codice versionato, test automatici, valutazione della qualità delle risposte e CI/CD." },
+      { title: "Scalabilità ed esercizio", text: "Distribuire in container su server aziendali, cloud o Kubernetes, con ambienti separati e configurazione come codice; garantire osservabilità, audit, controllo degli accessi e dei costi, conformità GDPR; accompagnare gli utenti nell'adozione." },
     ],
     contactTitle: "Devi portare l'AI in un processo reale?",
     contactText:
