@@ -45,7 +45,7 @@ export const strings = {
     steps: [
       { title: "Processes and goals", text: "Study the as-is processes and flows with the people who do the work, gather their needs and design the to-be: a plan for digitalization and optimization, with AI where it adds value." },
       { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, and decide contracts, data and security up front, so the system grows without rewrites." },
-      { title: "Integrations and APIs", text: "Integrate AI models from different providers and local on-premise models through gateways and middleware; connect ERP, management software and third-party services through APIs built on established patterns and documented; assemble existing components instead of rewriting them." },
+      { title: "Integrations and APIs", text: "Integrate AI models from different providers and local on-premise models through gateways and middleware; connect ERP, management software and third-party services through documented APIs built on established patterns, assembling existing components or creating custom ones." },
       { title: "Prototype and AI-native development", text: "Build a prototype on real data in a few days and validate it with the users; then develop in sprints, AI-native and spec-driven, with coding agents, roadmap and issues, versioned code, automated tests and CI/CD." },
       { title: "Scalability and operations", text: "Deploy in containers, with separate environments and configuration managed as code; ensure observability, access control, audit and planned releases, on-premise, in the cloud or on Kubernetes." },
     ],
@@ -89,7 +89,7 @@ export const strings = {
     steps: [
       { title: "Processi e obiettivi", text: "Studiare i processi as-is e i flussi con chi fa il lavoro, raccogliere le esigenze e disegnare il to-be: un piano di digitalizzazione e ottimizzazione, con l'AI dove porta valore." },
       { title: "Requisiti e architettura", text: "Scrivere requisiti e criteri di accettazione prima del codice e decidere in anticipo contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
-      { title: "Integrazioni e API", text: "Integrare modelli AI di fornitori diversi e modelli locali on-premise attraverso gateway e middleware; collegare ERP, gestionali e servizi di terze parti con API costruite su pattern consolidati e documentate; assemblare componenti esistenti invece di riscriverli." },
+      { title: "Integrazioni e API", text: "Integrare modelli AI di fornitori diversi e modelli locali on-premise attraverso gateway e middleware; collegare ERP, gestionali e servizi di terze parti con API documentate e costruite su pattern consolidati, assemblando componenti esistenti o creandone di personalizzati." },
       { title: "Prototipo e sviluppo AI-native", text: "Costruire in pochi giorni un prototipo su dati reali e validarlo con gli utenti; poi sviluppare a sprint in modo AI-native e spec-driven, con agenti di programmazione, roadmap e issue, codice versionato, test automatici e CI/CD." },
       { title: "Scalabilità ed esercizio", text: "Distribuire in container, con ambienti separati e configurazione gestita come codice; garantire osservabilità, controllo degli accessi, audit e rilasci pianificati, on-premise, in cloud o su Kubernetes." },
     ],
