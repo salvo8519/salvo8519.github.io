@@ -27,7 +27,6 @@ export const strings = {
     projectsTitle: "Recent projects, ready to run",
     projectsLead:
       "Each one is documented, tested in its own pipeline and released under an open licence. This page reads them from GitHub at every build.",
-    featured: "Featured",
     docs: "Documentation",
     code: "Code",
     privateEyebrow: "Private projects",
@@ -71,7 +70,6 @@ export const strings = {
     projectsTitle: "Progetti recenti, pronti da usare",
     projectsLead:
       "Ognuno è documentato, testato nella sua pipeline e rilasciato con licenza aperta. Questa pagina li legge da GitHub a ogni aggiornamento.",
-    featured: "In evidenza",
     docs: "Documentazione",
     code: "Codice",
     privateEyebrow: "Progetti privati",
