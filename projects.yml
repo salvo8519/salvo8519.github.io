@@ -50,6 +50,20 @@ projects:
         PLC, macchine CNC e contatori tramite un edge gateway, cataloga
         macchine e segnali, e alimenta Grafana, Power BI e il machine learning.
 
+  - name: SiftLake
+    repo: salvo8519/siftlake
+    stack: TypeScript, Go, Rust, PostgreSQL
+    docs: https://salvo8519.github.io/siftlake/
+    tagline:
+      en: >-
+        Data ingestion with contracts: feeds from SFTP, S3, databases or
+        webhooks are validated against data contracts, and invalid records go
+        to quarantine before they reach the datasets.
+      it: >-
+        Acquisizione dati con contratti: i flussi da SFTP, S3, database o
+        webhook vengono validati da contratti sui dati, e i record non validi
+        finiscono in quarantena prima di arrivare ai dataset.
+
   - name: CronForge
     repo: salvo8519/cronforge
     status: v1.0
