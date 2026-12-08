@@ -25,6 +25,8 @@ projects:
     links:
       - label: PyPI
         url: https://pypi.org/project/fairmark/
+      - label: crates.io
+        url: https://crates.io/crates/fairmark-core
     tagline:
       en: >-
         Deterministic valuation engine for analysts and AI agents. The model
