@@ -31,12 +31,16 @@ export const strings = {
     docs: "Documentation",
     code: "Code",
     methodEyebrow: "How I work",
-    methodTitle: "From a notebook to production, one contract at a time",
+    methodTitle: "From the real problem to production, with an engineering method",
+    methodLead:
+      "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. I develop with coding agents, spec-driven and contract-first.",
     steps: [
-      { title: "Notebook", text: "Explore the problem on real data and measure the result before writing any service." },
-      { title: "Library", text: "Turn what works into a tested package with a written contract on input and output." },
-      { title: "Agent tools", text: "Expose it through MCP and APIs, so agents and existing systems can use it safely." },
-      { title: "Production", text: "Deploy with observability, access control and audit: on-premise, in the cloud or on Kubernetes." },
+      { title: "The real problem", text: "Find where time, money or quality is lost, with the people who do the work, and measure it." },
+      { title: "Processes and flows", text: "Map the process as it is and as it should be: steps, data flows, systems involved, exceptions." },
+      { title: "Requirements", text: "Turn the needs into written requirements and acceptance criteria, before any code." },
+      { title: "Architecture", text: "Decide contracts, boundaries, data and security first, so the system can grow without rewrites." },
+      { title: "Rapid prototype", text: "Build a working prototype on real data in days, with agents, and validate it with the users." },
+      { title: "Scale and production", text: "Take it to production with observability, access control and audit: on-premise, in the cloud or on Kubernetes." },
     ],
     contactTitle: "Bringing AI into a real process?",
     contactText:
@@ -64,12 +68,16 @@ export const strings = {
     docs: "Documentazione",
     code: "Codice",
     methodEyebrow: "Come lavoro",
-    methodTitle: "Dal notebook alla produzione, un contratto alla volta",
+    methodTitle: "Dal problema reale alla produzione, con un metodo da ingegnere",
+    methodLead:
+      "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Sviluppo con agenti di programmazione, partendo da specifiche e contratti.",
     steps: [
-      { title: "Notebook", text: "Esploro il problema su dati reali e misuro il risultato prima di scrivere un servizio." },
-      { title: "Libreria", text: "Trasformo ciò che funziona in un pacchetto testato, con un contratto scritto su input e output." },
-      { title: "Strumenti per agenti", text: "Lo espongo tramite MCP e API, perché agenti e sistemi esistenti lo usino in sicurezza." },
-      { title: "Produzione", text: "Lo porto in produzione con osservabilità, controllo degli accessi e audit: on-premise, in cloud o su Kubernetes." },
+      { title: "Il problema reale", text: "Individuo dove si perdono tempo, denaro o qualità, insieme a chi fa il lavoro, e lo misuro." },
+      { title: "Processi e flussi", text: "Mappo il processo com'è e come dovrebbe essere: passaggi, flussi di dati, sistemi coinvolti, eccezioni." },
+      { title: "Requisiti", text: "Trasformo le esigenze in requisiti scritti e criteri di accettazione, prima di qualsiasi codice." },
+      { title: "Architettura", text: "Decido prima contratti, confini, dati e sicurezza, così il sistema cresce senza riscritture." },
+      { title: "Prototipo rapido", text: "Costruisco in pochi giorni un prototipo funzionante su dati reali, con gli agenti, e lo valido con gli utenti." },
+      { title: "Scalabilità e produzione", text: "Lo porto in produzione con osservabilità, controllo degli accessi e audit: on-premise, in cloud o su Kubernetes." },
     ],
     contactTitle: "Devi portare l'AI in un processo reale?",
     contactText:
