@@ -12,7 +12,6 @@ export const site = {
 export const strings = {
   en: {
     htmlLang: "en",
-    locale: "en-GB",
     title: "Salvatore Miseo — AI developer",
     metaDescription:
       "AI developer. Agentic pipelines, RAG systems, AI gateways and enterprise integrations, taken to production. Open source projects and how I work.",
@@ -31,8 +30,6 @@ export const strings = {
     featured: "Featured",
     docs: "Documentation",
     code: "Code",
-    started: "Started",
-    updated: "last update",
     privateEyebrow: "Private projects",
     privateTitle: "Work in progress, not public",
     privateLead: "What they do, without the code.",
@@ -60,7 +57,6 @@ export const strings = {
   },
   it: {
     htmlLang: "it",
-    locale: "it-IT",
     title: "Salvatore Miseo — AI developer",
     metaDescription:
       "AI developer. Pipeline agentiche, sistemi RAG, gateway AI e integrazioni enterprise, portati in produzione. Progetti open source e metodo di lavoro.",
@@ -79,8 +75,6 @@ export const strings = {
     featured: "In evidenza",
     docs: "Documentazione",
     code: "Codice",
-    started: "Avviato a",
-    updated: "ultimo aggiornamento",
     privateEyebrow: "Progetti privati",
     privateTitle: "Lavori in corso, non pubblici",
     privateLead: "Cosa fanno, senza il codice.",

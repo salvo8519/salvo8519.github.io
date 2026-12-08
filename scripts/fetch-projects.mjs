@@ -54,8 +54,6 @@ async function describe(entry) {
     docs: entry.docs ?? repo.homepage ?? null,
     description: repo.description ?? "",
     release: release?.tag_name ?? null,
-    started: repo.created_at,
-    updated: repo.pushed_at,
     status: entry.status ?? release?.tag_name ?? null,
     released: Boolean(entry.released),
     featured: Boolean(entry.featured),
