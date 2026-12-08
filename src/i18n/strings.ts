@@ -48,7 +48,9 @@ export const strings = {
       { title: "Requirements", text: "Turn the needs into written requirements and acceptance criteria, before any code." },
       { title: "Architecture", text: "Decide contracts, boundaries, data and security first, so the system can grow without rewrites." },
       { title: "Rapid prototype", text: "Build a working prototype on real data in days, with agents, and validate it with the users." },
-      { title: "Scale and production", text: "Take it to production with observability, access control and audit: on-premise, in the cloud or on Kubernetes." },
+      { title: "Structured development", text: "Develop in short sprints with a spec-driven, AI-native method: roadmap and issues, versioned code, automated tests, CI/CD and planned releases." },
+      { title: "Scalability", text: "Package the system in containers, with separate environments for development, testing and production, and configuration managed as code." },
+      { title: "Production", text: "Run it with observability, access control and audit: on-premise, in the cloud or on Kubernetes." },
     ],
     contactTitle: "Bringing AI into a real process?",
     contactText:
@@ -93,7 +95,9 @@ export const strings = {
       { title: "Requisiti", text: "Trasformo le esigenze in requisiti scritti e criteri di accettazione, prima di qualsiasi codice." },
       { title: "Architettura", text: "Decido prima contratti, confini, dati e sicurezza, così il sistema cresce senza riscritture." },
       { title: "Prototipo rapido", text: "Costruisco in pochi giorni un prototipo funzionante su dati reali, con gli agenti, e lo valido con gli utenti." },
-      { title: "Scalabilità e produzione", text: "Lo porto in produzione con osservabilità, controllo degli accessi e audit: on-premise, in cloud o su Kubernetes." },
+      { title: "Sviluppo strutturato", text: "Lavoro a sprint brevi con un metodo AI-native guidato dalle specifiche: roadmap e issue, codice versionato, test automatici, CI/CD e rilasci pianificati." },
+      { title: "Scalabilità", text: "Impacchetto il sistema in container, con ambienti separati per sviluppo, test e produzione, e configurazione gestita come codice." },
+      { title: "Produzione", text: "Lo metto in esercizio con osservabilità, controllo degli accessi e audit: on-premise, in cloud o su Kubernetes." },
     ],
     contactTitle: "Devi portare l'AI in un processo reale?",
     contactText:
