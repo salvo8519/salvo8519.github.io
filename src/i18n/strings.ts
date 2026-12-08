@@ -43,12 +43,10 @@ export const strings = {
     methodLead:
       "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. I develop with coding agents, spec-driven and contract-first.",
     steps: [
-      { title: "Process analysis", text: "Study the as-is processes and flows with the people who do the work, gather their needs and design the to-be: a plan for digitalization and optimization, with AI where it adds value." },
-      { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, then decide contracts, data and security so the system grows without rewrites." },
-      { title: "Rapid prototype", text: "Build a working prototype on real data in days, with agents, and validate it with the users." },
-      { title: "Structured development", text: "Develop in short sprints with a spec-driven, AI-native method: roadmap and issues, versioned code, automated tests, CI/CD and planned releases." },
-      { title: "Scalability", text: "Package the system in containers, with separate environments for development, testing and production, and configuration managed as code." },
-      { title: "Production", text: "Run it with observability, access control and audit: on-premise, in the cloud or on Kubernetes." },
+      { title: "Processes and goals", text: "Study the as-is processes and flows with the people who do the work, gather their needs and design the to-be: a plan for digitalization and optimization, with AI where it adds value." },
+      { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, and decide contracts, data and security up front, so the system grows without rewrites." },
+      { title: "Prototype and development", text: "A prototype on real data in a few days, validated with the users; then development in sprints driven by specifications, with roadmap and issues, versioned code, automated tests and CI/CD." },
+      { title: "Scalability and operations", text: "Containers, separate environments and configuration managed as code; observability, access control, audit and planned releases, on-premise, in the cloud or on Kubernetes." },
     ],
     contactTitle: "Bringing AI into a real process?",
     contactText:
@@ -88,12 +86,10 @@ export const strings = {
     methodLead:
       "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Sviluppo con agenti di programmazione, partendo da specifiche e contratti.",
     steps: [
-      { title: "Analisi dei processi", text: "Studio i processi as-is e i flussi con chi fa il lavoro, raccolgo le esigenze e disegno il to-be: un piano di digitalizzazione e ottimizzazione, con l'AI dove porta valore." },
-      { title: "Requisiti e architettura", text: "Scrivo requisiti e criteri di accettazione prima del codice, poi decido contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
-      { title: "Prototipo rapido", text: "Costruisco in pochi giorni un prototipo funzionante su dati reali, con gli agenti, e lo valido con gli utenti." },
-      { title: "Sviluppo strutturato", text: "Lavoro a sprint brevi con un metodo AI-native guidato dalle specifiche: roadmap e issue, codice versionato, test automatici, CI/CD e rilasci pianificati." },
-      { title: "Scalabilità", text: "Impacchetto il sistema in container, con ambienti separati per sviluppo, test e produzione, e configurazione gestita come codice." },
-      { title: "Produzione", text: "Lo metto in esercizio con osservabilità, controllo degli accessi e audit: on-premise, in cloud o su Kubernetes." },
+      { title: "Processi e obiettivi", text: "Studio i processi as-is e i flussi con chi fa il lavoro, raccolgo le esigenze e disegno il to-be: un piano di digitalizzazione e ottimizzazione, con l'AI dove porta valore." },
+      { title: "Requisiti e architettura", text: "Scrivo requisiti e criteri di accettazione prima del codice e decido in anticipo contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
+      { title: "Prototipo e sviluppo", text: "Un prototipo su dati reali in pochi giorni, validato con gli utenti; poi sviluppo a sprint guidato dalle specifiche, con roadmap e issue, codice versionato, test automatici e CI/CD." },
+      { title: "Scalabilità ed esercizio", text: "Container, ambienti separati e configurazione gestita come codice; osservabilità, controllo degli accessi, audit e rilasci pianificati, on-premise, in cloud o su Kubernetes." },
     ],
     contactTitle: "Devi portare l'AI in un processo reale?",
     contactText:
