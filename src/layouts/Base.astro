@@ -1,0 +1,32 @@
+---
+import "../styles/global.css";
+import { site, strings, type Lang } from "../i18n/strings";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = strings[lang];
+const path = lang === "it" ? "/it/" : "/";
+---
+<!doctype html>
+<html lang={t.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.metaDescription} />
+    <link rel="canonical" href={`${site.url}${path}`} />
+    <link rel="alternate" hreflang="en" href={`${site.url}/`} />
+    <link rel="alternate" hreflang="it" href={`${site.url}/it/`} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={t.title} />
+    <meta property="og:description" content={t.metaDescription} />
+    <meta property="og:url" content={`${site.url}${path}`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

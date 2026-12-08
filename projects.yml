@@ -1,0 +1,98 @@
+# The one file curated by hand. Everything else about a project is read from
+# GitHub at build time: description, documentation URL, latest release and
+# the showcase image at docs/assets/showcase.png (see AGENTS.md).
+#
+# Fields
+#   name      display name
+#   repo      owner/name on GitHub
+#   status    shown on the card ("Pre-release", "Pre-alpha"...). When omitted,
+#             the latest GitHub release is shown, so a new release updates it.
+#   released  true when the status is a released version (shown in green)
+#   featured  true for the one project shown full width at the top
+#   stack     one short line
+#   docs      documentation URL; when omitted, the repository homepage is used
+#   links     extra links shown after Documentation and Code
+#   tagline   one value statement per language, as on the profile README
+
+projects:
+  - name: Fairmark
+    repo: salvo8519/fairmark
+    status: Pre-release
+    released: false
+    featured: true
+    stack: Rust core, Python SDK, MCP
+    docs: https://salvo8519.github.io/fairmark/
+    links:
+      - label: PyPI
+        url: https://pypi.org/project/fairmark/
+    tagline:
+      en: >-
+        Deterministic valuation engine for analysts and AI agents. The model
+        reads and writes, Fairmark does the math: exact, reproducible,
+        traceable.
+      it: >-
+        Motore di valutazione deterministico per analisti e agenti AI. Il
+        modello legge e scrive, Fairmark fa i calcoli: esatti, riproducibili,
+        tracciabili.
+
+  - name: PLCLake
+    repo: salvo8519/plclake
+    released: true
+    stack: TypeScript, React, PostgreSQL, Python edge
+    docs: https://salvo8519.github.io/plclake/
+    tagline:
+      en: >-
+        Industrial data connector: collects live data from PLCs, CNC machines
+        and energy meters through an edge gateway, catalogues machines and
+        signals, and feeds Grafana, Power BI and machine learning.
+      it: >-
+        Connettore per i dati industriali: raccoglie in tempo reale i dati di
+        PLC, macchine CNC e contatori tramite un edge gateway, cataloga
+        macchine e segnali, e alimenta Grafana, Power BI e il machine learning.
+
+  - name: CronForge
+    repo: salvo8519/cronforge
+    status: v1.0
+    released: true
+    stack: TypeScript, PostgreSQL, NATS, Rust runner
+    docs: https://salvo8519.github.io/cronforge/
+    tagline:
+      en: >-
+        Self-hosted control plane for scheduled jobs and business workflows:
+        holiday calendars, a failure queue with replay, an encrypted vault and
+        a tamper-evident audit trail.
+      it: >-
+        Piattaforma self-hosted per governare job pianificati e workflow
+        aziendali: calendari delle festività, coda dei fallimenti con
+        riesecuzione, vault cifrato e audit a prova di manomissione.
+
+  - name: Keelstone
+    repo: salvo8519/keelstone
+    status: Pre-release
+    released: false
+    stack: Python, Copier, Kubernetes
+    docs: https://salvo8519.github.io/keelstone/
+    tagline:
+      en: >-
+        Enterprise FastAPI template, ready on day one: tenants segregated by
+        the database, single sign-on, a versioned API contract and an agent
+        layer.
+      it: >-
+        Template FastAPI enterprise, pronto dal primo giorno: tenant separati
+        dal database, single sign-on, contratto API versionato e un livello
+        per gli agenti.
+
+  - name: Wayloop
+    repo: salvo8519/wayloop
+    status: Pre-alpha
+    released: false
+    stack: Rust
+    docs: https://salvo8519.github.io/wayloop/
+    tagline:
+      en: >-
+        Spec-driven agentic loop for whole software projects: from idea to
+        merged code, in your issues, with humans at the gates.
+      it: >-
+        Ciclo agentico spec-driven per interi progetti software: dall'idea al
+        codice integrato, nelle tue issue, con le persone ai punti di
+        controllo.

@@ -1,0 +1,57 @@
+---
+import { strings, type Lang } from "../i18n/strings";
+
+interface Project {
+  id: string; name: string; url: string; docs: string | null; status: string | null;
+  released: boolean; featured: boolean; stack: string;
+  links: { label: string; url: string }[]; tagline: Record<Lang, string>; image: string | null;
+}
+interface Props { project: Project; lang: Lang; featured?: boolean }
+const { project: p, lang, featured = false } = Astro.props;
+const t = strings[lang];
+---
+<article class:list={["card", { featured, "no-image": !p.image }]}>
+  {p.image && (
+    <a class="shot" href={p.docs ?? p.url} tabindex="-1" aria-hidden="true">
+      <img src={p.image} alt="" width="1920" height="1200" loading="lazy" decoding="async" />
+    </a>
+  )}
+  <div class="body">
+    <div class="head">
+      <h3>{p.name}</h3>
+      <div class="tags">
+        {featured && <span class="tag">{t.featured}</span>}
+        {p.status && <span class:list={["meta", "status", { released: p.released }]}>{p.status}</span>}
+      </div>
+    </div>
+    <p>{p.tagline[lang]}</p>
+    <span class="meta">{p.stack}</span>
+    <nav class="links" aria-label={p.name}>
+      {p.docs && <a href={p.docs}>{t.docs}</a>}
+      <a href={p.url}>{t.code}</a>
+      {p.links.map((l) => <a href={l.url}>{l.label}</a>)}
+    </nav>
+  </div>
+</article>
+
+<style>
+  .card { background: var(--raised); border: 1px solid var(--hairline); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { display: block; }
+  .shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--hairline); }
+  .body { padding: 28px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px var(--space-2); }
+  h3 { font-size: 22px; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; white-space: nowrap; }
+  .tag { font-family: var(--mono); font-size: 12px; background: var(--accent-tint); color: #6b5115; padding: 4px 10px; border-radius: var(--radius-pill); }
+  .status { color: var(--accent-text); }
+  .status.released { color: var(--success); }
+  p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--body); flex-grow: 1; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 600; padding-top: 4px; }
+  .featured { flex-direction: row; flex-wrap: wrap; }
+  .featured .shot { flex: 1 1 520px; min-width: 0; }
+  .featured .shot img { height: 100%; border-bottom: 0; border-right: 1px solid var(--hairline); }
+  .featured .body { flex: 1 1 380px; padding: 40px; justify-content: center; }
+  .featured h3 { font-size: 30px; }
+  .featured p { font-size: 16px; flex-grow: 0; }
+  .featured.no-image .body { flex-basis: 100%; }
+</style>

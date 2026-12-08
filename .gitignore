@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+# Generated at build time by scripts/fetch-projects.mjs
+src/data/projects.json
+public/showcase/
