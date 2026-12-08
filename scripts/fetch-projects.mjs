@@ -22,8 +22,22 @@ const headers = {
   ...(token ? { Authorization: `Bearer ${token}` } : {}),
 };
 
+// GitHub answers 5xx now and then; a short retry keeps a transient error
+// from stopping the publication. 4xx answers are not retried.
+const RETRIES = 3;
+const RETRY_DELAY_MS = 2000;
+
+async function fetchWithRetry(url, options) {
+  for (let attempt = 1; ; attempt++) {
+    const response = await fetch(url, options);
+    if (response.status < 500 || attempt === RETRIES) return response;
+    console.warn(`fetch-projects: ${url} answered ${response.status}, retry ${attempt} of ${RETRIES - 1}`);
+    await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS * attempt));
+  }
+}
+
 async function getJson(url, { optional = false } = {}) {
-  const response = await fetch(url, { headers });
+  const response = await fetchWithRetry(url, { headers });
   if (optional && response.status === 404) return null;
   if (!response.ok) throw new Error(`${url} answered ${response.status}`);
   return response.json();
@@ -31,7 +45,7 @@ async function getJson(url, { optional = false } = {}) {
 
 async function getShowcase(repo, branch, name) {
   const url = `https://raw.githubusercontent.com/${repo}/${branch}/${SHOWCASE_PATH}`;
-  const response = await fetch(url, { headers: { "User-Agent": headers["User-Agent"] } });
+  const response = await fetchWithRetry(url, { headers: { "User-Agent": headers["User-Agent"] } });
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`${url} answered ${response.status}`);
   const file = `${OUT_IMAGES}/${name}.png`;
