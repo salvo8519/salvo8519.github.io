@@ -11,6 +11,12 @@ const SITE = "https://salvo8519.github.io";
 const OWN_PAGES = ["/", "/it/"];
 // Hosts that refuse automated requests although the page exists.
 const SKIP = [/^https:\/\/www\.linkedin\.com\//, /^https:\/\/fonts\.(googleapis|gstatic)\.com/];
+// Some registries (crates.io) refuse requests without an identifying User-Agent
+// and answer 404 unless the request asks for a page.
+const HEADERS = {
+  "User-Agent": "salvo8519.github.io link check (https://github.com/salvo8519/salvo8519.github.io)",
+  Accept: "text/html,*/*;q=0.8",
+};
 
 async function htmlFiles(dir) {
   const out = [];
@@ -40,8 +46,8 @@ for (let [url, file] of urls) {
   }
   if (!url.startsWith("http") || SKIP.some((re) => re.test(url))) continue;
   try {
-    let response = await fetch(url, { method: "HEAD", redirect: "follow" });
-    if (response.status === 405 || response.status === 403) response = await fetch(url, { redirect: "follow" });
+    let response = await fetch(url, { method: "HEAD", redirect: "follow", headers: HEADERS });
+    if (response.status === 405 || response.status === 403) response = await fetch(url, { redirect: "follow", headers: HEADERS });
     if (!response.ok) failures.push(`${url} answered ${response.status} (in ${file})`);
   } catch (error) {
     failures.push(`${url} unreachable: ${error.message} (in ${file})`);
