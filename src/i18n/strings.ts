@@ -39,7 +39,7 @@ export const strings = {
       { title: "Enterprise authentication service", status: "Designed", text: "Designed together with its security, architecture and GDPR analyses, including a record of processing activities. FastAPI." },
     ],
     methodEyebrow: "How I work",
-    methodTitle: "Five phases, from the process to software in operation",
+    methodTitle: "Five phases, from the process to a system in operation",
     methodLead:
       "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. Development is AI-native: coding agents work from specifications and contracts (spec-driven, contract-first).",
     steps: [
@@ -83,7 +83,7 @@ export const strings = {
       { title: "Servizio di autenticazione enterprise", status: "Progettato", text: "Progettato insieme alle analisi di sicurezza, di architettura e GDPR, compreso il registro dei trattamenti. FastAPI." },
     ],
     methodEyebrow: "Come lavoro",
-    methodTitle: "Cinque fasi, dal processo al software in esercizio",
+    methodTitle: "Cinque fasi, dal processo al sistema in esercizio",
     methodLead:
       "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Lo sviluppo è AI-native: agenti di programmazione che lavorano da specifiche e contratti (spec-driven, contract-first).",
     steps: [
