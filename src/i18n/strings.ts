@@ -12,13 +12,14 @@ export const site = {
 export const strings = {
   en: {
     htmlLang: "en",
+    locale: "en-GB",
     title: "Salvatore Miseo — AI developer",
     metaDescription:
       "AI developer. Agentic pipelines, RAG systems, AI gateways and enterprise integrations, taken to production. Open source projects and how I work.",
     nav: { projects: "Projects", method: "How I work", contact: "Contact" },
     langSwitch: { label: "Italiano", href: "/it/" },
     eyebrow: "AI developer · Salerno, Italy",
-    headline: "I bring AI into how companies actually work, and take it to production.",
+    headline: "I combine process analysis and AI development, from the real problem to production.",
     lead:
       "Agentic pipelines, RAG systems, AI gateways and integrations with ERP, WMS and TMS. I start from the process: more than 20 process redesign projects, and ten years in finance and real estate before software.",
     ctaProjects: "See the projects",
@@ -30,6 +31,15 @@ export const strings = {
     featured: "Featured",
     docs: "Documentation",
     code: "Code",
+    updated: "Updated",
+    privateEyebrow: "Private projects",
+    privateTitle: "Work in progress, not public",
+    privateLead: "What they do, without the code.",
+    privateProjects: [
+      { title: "AI workflow orchestration platform", status: "In progress", text: "Automation workflows served as enterprise-grade APIs: a workflow enters a registry and becomes an authenticated endpoint, with grants, multi-level quotas, durable executions and retries. Contracts on input, output and lifecycle; usage metered in units of work for billing; audit and GDPR pseudonymisation; white-label per company. The automation engine is a configuration choice, plugged in through adapters. Next: structured document parsing, and personal-data anonymisation, planned as a separate open-source service written in Rust." },
+      { title: "Enterprise help desk with RAG", status: "Working MVP", text: "Multi-tenant knowledge platform for companies and departments, with role-based access, a knowledge base hub and an AI help desk agent. FastAPI, React. Next: moving the vector store to Qdrant." },
+      { title: "Enterprise authentication service", status: "Designed", text: "Designed together with its security, architecture and GDPR analyses, including a record of processing activities. FastAPI." },
+    ],
     methodEyebrow: "How I work",
     methodTitle: "From the real problem to production, with an engineering method",
     methodLead:
@@ -49,13 +59,14 @@ export const strings = {
   },
   it: {
     htmlLang: "it",
+    locale: "it-IT",
     title: "Salvatore Miseo — AI developer",
     metaDescription:
       "AI developer. Pipeline agentiche, sistemi RAG, gateway AI e integrazioni enterprise, portati in produzione. Progetti open source e metodo di lavoro.",
     nav: { projects: "Progetti", method: "Come lavoro", contact: "Contatti" },
     langSwitch: { label: "English", href: "/" },
     eyebrow: "AI developer · Salerno",
-    headline: "Porto l'AI dentro il modo in cui le aziende lavorano davvero, e la porto in produzione.",
+    headline: "Unisco l'analisi dei processi e lo sviluppo AI, dal problema reale alla produzione.",
     lead:
       "Pipeline agentiche, sistemi RAG, gateway AI e integrazioni con ERP, WMS e TMS. Parto dal processo: oltre 20 progetti di ridisegno dei processi, e dieci anni in finanza e real estate prima del software.",
     ctaProjects: "Vedi i progetti",
@@ -67,6 +78,15 @@ export const strings = {
     featured: "In evidenza",
     docs: "Documentazione",
     code: "Codice",
+    updated: "Aggiornato",
+    privateEyebrow: "Progetti privati",
+    privateTitle: "Lavori in corso, non pubblici",
+    privateLead: "Cosa fanno, senza il codice.",
+    privateProjects: [
+      { title: "Piattaforma di orchestrazione di workflow AI", status: "In sviluppo", text: "Workflow di automazione serviti come API di livello enterprise: un workflow entra in un registro e diventa un endpoint autenticato, con permessi, quote su più livelli, esecuzioni durevoli e tentativi automatici. Contratti su input, output e ciclo di vita; consumi misurati in unità di lavoro per la fatturazione; audit e pseudonimizzazione GDPR; white-label per azienda. Il motore di automazione è una scelta di configurazione, collegato tramite adattatori. Prossimi passi: parsing strutturato dei documenti e anonimizzazione dei dati personali, prevista come servizio open source separato scritto in Rust." },
+      { title: "Help desk aziendale con RAG", status: "MVP funzionante", text: "Piattaforma di conoscenza multi-tenant per aziende e reparti, con accesso basato sui ruoli, un hub della base di conoscenza e un agente AI di help desk. FastAPI, React. Prossimo passo: portare il database vettoriale su Qdrant." },
+      { title: "Servizio di autenticazione enterprise", status: "Progettato", text: "Progettato insieme alle analisi di sicurezza, di architettura e GDPR, compreso il registro dei trattamenti. FastAPI." },
+    ],
     methodEyebrow: "Come lavoro",
     methodTitle: "Dal problema reale alla produzione, con un metodo da ingegnere",
     methodLead:

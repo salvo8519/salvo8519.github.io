@@ -4,11 +4,12 @@ import { strings, type Lang } from "../i18n/strings";
 interface Project {
   id: string; name: string; url: string; docs: string | null; status: string | null;
   released: boolean; featured: boolean; stack: string;
-  links: { label: string; url: string }[]; tagline: Record<Lang, string>; image: string | null;
+  links: { label: string; url: string }[]; tagline: Record<Lang, string>; image: string | null; updated: string;
 }
 interface Props { project: Project; lang: Lang; featured?: boolean }
 const { project: p, lang, featured = false } = Astro.props;
 const t = strings[lang];
+const updated = new Intl.DateTimeFormat(t.locale, { day: "numeric", month: "short", year: "numeric" }).format(new Date(p.updated));
 ---
 <article class:list={["card", { featured, "no-image": !p.image }]}>
   {p.image && (
@@ -26,6 +27,7 @@ const t = strings[lang];
     </div>
     <p>{p.tagline[lang]}</p>
     <span class="meta">{p.stack}</span>
+    <span class="meta">{t.updated} <time datetime={p.updated}>{updated}</time></span>
     <nav class="links" aria-label={p.name}>
       {p.docs && <a href={p.docs}>{t.docs}</a>}
       <a href={p.url}>{t.code}</a>
