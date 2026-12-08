@@ -7,8 +7,6 @@ import data from "../data/projects.json";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = strings[lang];
-const featured = data.projects.find((p) => p.featured);
-const others = data.projects.filter((p) => !p.featured);
 ---
 <Base lang={lang}>
   <header class="hero">
@@ -44,9 +42,8 @@ const others = data.projects.filter((p) => !p.featured);
         </div>
         <p class="aside">{t.projectsLead}</p>
       </div>
-      {featured && <ProjectCard project={featured} lang={lang} featured />}
       <div class="grid">
-        {others.map((p) => <ProjectCard project={p} lang={lang} />)}
+        {data.projects.map((p) => <ProjectCard project={p} lang={lang} />)}
       </div>
     </section>
 
@@ -126,7 +123,7 @@ const others = data.projects.filter((p) => !p.featured);
   .stack { display: flex; flex-direction: column; gap: 10px; }
   .aside.wide { max-width: 720px; }
   .aside { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 440px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: var(--space-3); align-items: start; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: var(--space-3); align-items: stretch; }
   .private { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: var(--space-3); align-items: start; }
   .private article { border-top: 1px solid var(--hairline); padding-top: 20px; display: flex; flex-direction: column; gap: 10px; }
   .private-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }

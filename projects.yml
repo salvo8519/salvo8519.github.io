@@ -8,17 +8,19 @@
 #   status    shown on the card while the project has no published release
 #             ("Pre-release", "Pre-alpha"...). Once GitHub has a release, its
 #             tag is shown in green instead, with no change here.
-#   featured  true for the one project shown full width at the top
 #   stack     one short line
 #   docs      documentation URL; when omitted, the repository homepage is used
 #   links     extra links shown after Documentation and Code
 #   tagline   one value statement per language, as on the profile README
+#
+# Order: the list order is the page order, two cards per row on desktop.
+# Keep projects without a showcase image next to each other, so every row
+# has cards of the same shape.
 
 projects:
   - name: Fairmark
     repo: salvo8519/fairmark
     status: Pre-release
-    featured: true
     stack: Rust core, Python SDK, MCP
     docs: https://salvo8519.github.io/fairmark/
     links:
@@ -35,6 +37,20 @@ projects:
         Motore di valutazione deterministico per analisti e agenti AI. Il
         modello legge e scrive, Fairmark fa i calcoli: esatti, riproducibili,
         tracciabili.
+
+  - name: Wayloop
+    repo: salvo8519/wayloop
+    status: Pre-alpha
+    stack: Rust
+    docs: https://salvo8519.github.io/wayloop/
+    tagline:
+      en: >-
+        Spec-driven agentic loop for whole software projects: from idea to
+        merged code, in your issues, with humans at the gates.
+      it: >-
+        Ciclo agentico spec-driven per interi progetti software: dall'idea al
+        codice integrato, nelle tue issue, con le persone ai punti di
+        controllo.
 
   - name: PLCLake
     repo: salvo8519/plclake
@@ -93,17 +109,3 @@ projects:
         Template FastAPI enterprise, pronto dal primo giorno: tenant separati
         dal database, single sign-on, contratto API versionato e un livello
         per gli agenti.
-
-  - name: Wayloop
-    repo: salvo8519/wayloop
-    status: Pre-alpha
-    stack: Rust
-    docs: https://salvo8519.github.io/wayloop/
-    tagline:
-      en: >-
-        Spec-driven agentic loop for whole software projects: from idea to
-        merged code, in your issues, with humans at the gates.
-      it: >-
-        Ciclo agentico spec-driven per interi progetti software: dall'idea al
-        codice integrato, nelle tue issue, con le persone ai punti di
-        controllo.

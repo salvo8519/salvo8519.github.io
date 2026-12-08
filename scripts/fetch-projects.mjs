@@ -72,7 +72,6 @@ async function describe(entry) {
     // without editing projects.yml. GitHub's "latest" skips pre-releases.
     status: release?.tag_name ?? entry.status ?? null,
     released: Boolean(release),
-    featured: Boolean(entry.featured),
     stack: entry.stack,
     links: entry.links ?? [],
     tagline: entry.tagline,
