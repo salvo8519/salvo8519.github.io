@@ -43,10 +43,8 @@ export const strings = {
     methodLead:
       "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. I develop with coding agents, spec-driven and contract-first.",
     steps: [
-      { title: "The real problem", text: "Find where time, money or quality is lost, with the people who do the work, and measure it." },
-      { title: "Processes and flows", text: "Map the process as it is and as it should be: steps, data flows, systems involved, exceptions." },
-      { title: "Requirements", text: "Turn the needs into written requirements and acceptance criteria, before any code." },
-      { title: "Architecture", text: "Decide contracts, boundaries, data and security first, so the system can grow without rewrites." },
+      { title: "Problem and process", text: "Find where time, money or quality is lost, with the people who do the work, and map the process as it is and as it should be." },
+      { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, then decide contracts, data and security so the system grows without rewrites." },
       { title: "Rapid prototype", text: "Build a working prototype on real data in days, with agents, and validate it with the users." },
       { title: "Structured development", text: "Develop in short sprints with a spec-driven, AI-native method: roadmap and issues, versioned code, automated tests, CI/CD and planned releases." },
       { title: "Scalability", text: "Package the system in containers, with separate environments for development, testing and production, and configuration managed as code." },
@@ -90,10 +88,8 @@ export const strings = {
     methodLead:
       "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Sviluppo con agenti di programmazione, partendo da specifiche e contratti.",
     steps: [
-      { title: "Il problema reale", text: "Individuo dove si perdono tempo, denaro o qualità, insieme a chi fa il lavoro, e lo misuro." },
-      { title: "Processi e flussi", text: "Mappo il processo com'è e come dovrebbe essere: passaggi, flussi di dati, sistemi coinvolti, eccezioni." },
-      { title: "Requisiti", text: "Trasformo le esigenze in requisiti scritti e criteri di accettazione, prima di qualsiasi codice." },
-      { title: "Architettura", text: "Decido prima contratti, confini, dati e sicurezza, così il sistema cresce senza riscritture." },
+      { title: "Problema e processi", text: "Individuo con chi fa il lavoro dove si perdono tempo, denaro o qualità, e mappo il processo com'è e come dovrebbe essere." },
+      { title: "Requisiti e architettura", text: "Scrivo requisiti e criteri di accettazione prima del codice, poi decido contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
       { title: "Prototipo rapido", text: "Costruisco in pochi giorni un prototipo funzionante su dati reali, con gli agenti, e lo valido con gli utenti." },
       { title: "Sviluppo strutturato", text: "Lavoro a sprint brevi con un metodo AI-native guidato dalle specifiche: roadmap e issue, codice versionato, test automatici, CI/CD e rilasci pianificati." },
       { title: "Scalabilità", text: "Impacchetto il sistema in container, con ambienti separati per sviluppo, test e produzione, e configurazione gestita come codice." },
