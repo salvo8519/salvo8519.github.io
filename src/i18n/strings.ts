@@ -39,12 +39,13 @@ export const strings = {
       { title: "Enterprise authentication service", status: "Designed", text: "Designed together with its security, architecture and GDPR analyses, including a record of processing activities. FastAPI." },
     ],
     methodEyebrow: "How I work",
-    methodTitle: "From the real problem to production, with an engineering method",
+    methodTitle: "From the real process to software in production, integrated with the systems you already use",
     methodLead:
       "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. I develop with coding agents, spec-driven and contract-first.",
     steps: [
       { title: "Processes and goals", text: "Study the as-is processes and flows with the people who do the work, gather their needs and design the to-be: a plan for digitalization and optimization, with AI where it adds value." },
       { title: "Requirements and architecture", text: "Write requirements and acceptance criteria before any code, and decide contracts, data and security up front, so the system grows without rewrites." },
+      { title: "Integrations and APIs", text: "Connect AI to the systems the company already uses: ERP, management software, databases and third-party services, through documented APIs, connectors and secure data flows." },
       { title: "Prototype and development", text: "A prototype on real data in a few days, validated with the users; then development in sprints driven by specifications, with roadmap and issues, versioned code, automated tests and CI/CD." },
       { title: "Scalability and operations", text: "Containers, separate environments and configuration managed as code; observability, access control, audit and planned releases, on-premise, in the cloud or on Kubernetes." },
     ],
@@ -82,12 +83,13 @@ export const strings = {
       { title: "Servizio di autenticazione enterprise", status: "Progettato", text: "Progettato insieme alle analisi di sicurezza, di architettura e GDPR, compreso il registro dei trattamenti. FastAPI." },
     ],
     methodEyebrow: "Come lavoro",
-    methodTitle: "Dal problema reale alla produzione, con un metodo da ingegnere",
+    methodTitle: "Dal processo reale al software in produzione, integrato con i sistemi che già usi",
     methodLead:
       "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Sviluppo con agenti di programmazione, partendo da specifiche e contratti.",
     steps: [
       { title: "Processi e obiettivi", text: "Studio i processi as-is e i flussi con chi fa il lavoro, raccolgo le esigenze e disegno il to-be: un piano di digitalizzazione e ottimizzazione, con l'AI dove porta valore." },
       { title: "Requisiti e architettura", text: "Scrivo requisiti e criteri di accettazione prima del codice e decido in anticipo contratti, dati e sicurezza, così il sistema cresce senza riscritture." },
+      { title: "Integrazioni e API", text: "Collego l'AI ai sistemi che l'azienda già usa: ERP, gestionali, database e servizi di terze parti, con API documentate, connettori e flussi di dati sicuri." },
       { title: "Prototipo e sviluppo", text: "Un prototipo su dati reali in pochi giorni, validato con gli utenti; poi sviluppo a sprint guidato dalle specifiche, con roadmap e issue, codice versionato, test automatici e CI/CD." },
       { title: "Scalabilità ed esercizio", text: "Container, ambienti separati e configurazione gestita come codice; osservabilità, controllo degli accessi, audit e rilasci pianificati, on-premise, in cloud o su Kubernetes." },
     ],
