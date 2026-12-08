@@ -33,7 +33,7 @@ export const strings = {
     methodEyebrow: "How I work",
     methodTitle: "From the real problem to production, with an engineering method",
     methodLead:
-      "I develop with coding agents, spec-driven and contract-first. The speed comes from the agents; the method keeps it safe.",
+      "The process and the business model come first. AI has removed the old bottlenecks of development; an engineering method is what turns a fast prototype into production software that scales. I develop with coding agents, spec-driven and contract-first.",
     steps: [
       { title: "The real problem", text: "Find where time, money or quality is lost, with the people who do the work, and measure it." },
       { title: "Processes and flows", text: "Map the process as it is and as it should be: steps, data flows, systems involved, exceptions." },
@@ -70,7 +70,7 @@ export const strings = {
     methodEyebrow: "Come lavoro",
     methodTitle: "Dal problema reale alla produzione, con un metodo da ingegnere",
     methodLead:
-      "Sviluppo con agenti di programmazione, partendo da specifiche e contratti. La velocità la danno gli agenti; il metodo la rende sicura.",
+      "Il processo e il modello di business vengono prima di tutto. L'AI ha eliminato i vecchi colli di bottiglia dello sviluppo; il metodo ingegneristico è ciò che trasforma un prototipo veloce in software di produzione che scala. Sviluppo con agenti di programmazione, partendo da specifiche e contratti.",
     steps: [
       { title: "Il problema reale", text: "Individuo dove si perdono tempo, denaro o qualità, insieme a chi fa il lavoro, e lo misuro." },
       { title: "Processi e flussi", text: "Mappo il processo com'è e come dovrebbe essere: passaggi, flussi di dati, sistemi coinvolti, eccezioni." },
