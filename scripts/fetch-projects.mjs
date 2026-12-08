@@ -68,8 +68,10 @@ async function describe(entry) {
     docs: entry.docs ?? repo.homepage ?? null,
     description: repo.description ?? "",
     release: release?.tag_name ?? null,
-    status: entry.status ?? release?.tag_name ?? null,
-    released: Boolean(entry.released),
+    // A published release always wins, so a new release reaches the site
+    // without editing projects.yml. GitHub's "latest" skips pre-releases.
+    status: release?.tag_name ?? entry.status ?? null,
+    released: Boolean(release),
     featured: Boolean(entry.featured),
     stack: entry.stack,
     links: entry.links ?? [],

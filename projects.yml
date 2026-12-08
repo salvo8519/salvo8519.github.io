@@ -5,9 +5,9 @@
 # Fields
 #   name      display name
 #   repo      owner/name on GitHub
-#   status    shown on the card ("Pre-release", "Pre-alpha"...). When omitted,
-#             the latest GitHub release is shown, so a new release updates it.
-#   released  true when the status is a released version (shown in green)
+#   status    shown on the card while the project has no published release
+#             ("Pre-release", "Pre-alpha"...). Once GitHub has a release, its
+#             tag is shown in green instead, with no change here.
 #   featured  true for the one project shown full width at the top
 #   stack     one short line
 #   docs      documentation URL; when omitted, the repository homepage is used
@@ -18,7 +18,6 @@ projects:
   - name: Fairmark
     repo: salvo8519/fairmark
     status: Pre-release
-    released: false
     featured: true
     stack: Rust core, Python SDK, MCP
     docs: https://salvo8519.github.io/fairmark/
@@ -39,7 +38,6 @@ projects:
 
   - name: PLCLake
     repo: salvo8519/plclake
-    released: true
     stack: TypeScript, React, PostgreSQL, Python edge
     docs: https://salvo8519.github.io/plclake/
     tagline:
@@ -55,7 +53,6 @@ projects:
   - name: CronForge
     repo: salvo8519/cronforge
     status: v1.0
-    released: true
     stack: TypeScript, PostgreSQL, NATS, Rust runner
     docs: https://salvo8519.github.io/cronforge/
     tagline:
@@ -71,7 +68,6 @@ projects:
   - name: Keelstone
     repo: salvo8519/keelstone
     status: Pre-release
-    released: false
     stack: Python, Copier, Kubernetes
     docs: https://salvo8519.github.io/keelstone/
     tagline:
@@ -87,7 +83,6 @@ projects:
   - name: Wayloop
     repo: salvo8519/wayloop
     status: Pre-alpha
-    released: false
     stack: Rust
     docs: https://salvo8519.github.io/wayloop/
     tagline:
