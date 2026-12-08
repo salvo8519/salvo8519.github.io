@@ -7,6 +7,7 @@
 
 import { mkdir, readFile, writeFile, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { dirname } from "node:path";
 import { parse } from "yaml";
 
 const SHOWCASE_PATH = "docs/assets/showcase.png";
@@ -68,6 +69,7 @@ const config = parse(await readFile("projects.yml", "utf8"));
 try {
   await rm(OUT_IMAGES, { recursive: true, force: true });
   await mkdir(OUT_IMAGES, { recursive: true });
+  await mkdir(dirname(OUT_DATA), { recursive: true });
   const projects = [];
   for (const entry of config.projects) projects.push(await describe(entry));
   await writeFile(OUT_DATA, JSON.stringify({ generatedAt: new Date().toISOString(), projects }, null, 2) + "\n");
