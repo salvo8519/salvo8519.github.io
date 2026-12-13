@@ -34,8 +34,7 @@ export const strings = {
     privateLead: "What they do, without the code.",
     privateProjects: [
       { title: "AI workflow orchestration platform", status: "In progress", text: "Automation workflows served as enterprise-grade APIs: a workflow enters a registry and becomes an authenticated endpoint, with grants, multi-level quotas, durable executions and retries. Contracts on input, output and lifecycle; usage metered in units of work for billing; audit and GDPR pseudonymisation; white-label per company. The automation engine is a configuration choice, plugged in through adapters. Next: structured document parsing, and personal-data anonymisation, planned as a separate open-source service written in Rust." },
-      { title: "Enterprise help desk with RAG", status: "Working MVP", text: "Multi-tenant knowledge platform for companies and departments, with role-based access, a knowledge base hub and an AI help desk agent. FastAPI, React. Next: moving the vector store to Qdrant." },
-      { title: "Enterprise authentication service", status: "Designed", text: "Designed together with its security, architecture and GDPR analyses, including a record of processing activities. FastAPI." },
+      { title: "Company knowledge platform with an AI assistant", status: "Working MVP", text: "Turns a department's FAQs, documents and solved cases into a verified knowledge base: entries come from Excel, PDF, Word or through the API, are classified and pass a review before they go to production. The assistant answers with its sources, remembers the conversation and collects user feedback. Separate companies and departments, roles, API keys and an activity log. FastAPI, React. Next: vector store on Qdrant." },
     ],
     methodEyebrow: "How I work",
     methodTitle: "Five phases, from the process to a system in operation",
@@ -77,8 +76,7 @@ export const strings = {
     privateLead: "Cosa fanno, senza il codice.",
     privateProjects: [
       { title: "Piattaforma di orchestrazione di workflow AI", status: "In sviluppo", text: "Workflow di automazione serviti come API di livello enterprise: un workflow entra in un registro e diventa un endpoint autenticato, con permessi, quote su più livelli, esecuzioni durevoli e tentativi automatici. Contratti su input, output e ciclo di vita; consumi misurati in unità di lavoro per la fatturazione; audit e pseudonimizzazione GDPR; white-label per azienda. Il motore di automazione è una scelta di configurazione, collegato tramite adattatori. Prossimi passi: parsing strutturato dei documenti e anonimizzazione dei dati personali, prevista come servizio open source separato scritto in Rust." },
-      { title: "Help desk aziendale con RAG", status: "MVP funzionante", text: "Piattaforma di conoscenza multi-tenant per aziende e reparti, con accesso basato sui ruoli, un hub della base di conoscenza e un agente AI di help desk. FastAPI, React. Prossimo passo: portare il database vettoriale su Qdrant." },
-      { title: "Servizio di autenticazione enterprise", status: "Progettato", text: "Progettato insieme alle analisi di sicurezza, di architettura e GDPR, compreso il registro dei trattamenti. FastAPI." },
+      { title: "Piattaforma di conoscenza aziendale con assistente AI", status: "MVP funzionante", text: "Trasforma FAQ, documenti e casi già risolti di un reparto in una base di conoscenza verificata: le voci arrivano da Excel, PDF, Word o via API, vengono classificate e passano una revisione prima di andare in produzione. L'assistente risponde citando le fonti, ricorda la conversazione e raccoglie il feedback degli utenti. Aziende e reparti separati, ruoli, chiavi API e registro delle attività. FastAPI, React. Prossimo passo: archivio vettoriale su Qdrant." },
     ],
     methodEyebrow: "Come lavoro",
     methodTitle: "Cinque fasi, dal processo al sistema in esercizio",
